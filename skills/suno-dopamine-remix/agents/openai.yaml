@@ -1,0 +1,5 @@
+interface:
+  display_name: "Suno Dopamine Remix"
+  short_description: "Build Suno remix prompts for high-energy edits"
+  brand_color: "#FF4F9A"
+  default_prompt: "Use $suno-dopamine-remix to turn this uploaded track into a dopamine-edit Suno prompt."
